@@ -1,5 +1,7 @@
 ## cyb-python-password-generator
-A password generator that has a customizable length. Based on a tutorial from Code with Josh: How to Generate Secure Random Passwords in Python [String &amp; Secrets] - Easy Edition.
+A password generator that has a customizable length. Based on a tutorial from Code with Josh: How to Generate Secure Random Passwords in Python [String &amp; Secrets] - Easy Edition. 
+
+https://www.youtube.com/watch?v=yEqgL7jzpGY
 
 This project is part of my early journey into Python programming and
 cybersecurity, focusing on secure password generation and basic
